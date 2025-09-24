@@ -1,6 +1,7 @@
 package com.inetBanking.testcases;
 
 import java.time.Duration;
+import java.util.concurrent.TimeUnit;
 
 import org.apache.log4j.Logger;
 import org.apache.log4j.PropertyConfigurator;
@@ -35,7 +36,9 @@ public class BaseClass {
 			System.setProperty("WebDriver.chrome.driver", readConfig.getChromepath());
 			driver = new ChromeDriver();
 		} else {
-			System.setProperty("WebDriver.edge.driver", readConfig.getEdgepath());
+			//System.out.println("edge path ===> "+readConfig.getEdgepath());
+			//System.setProperty("WebDriver.edge.driver", readConfig.getEdgepath());
+			System.setProperty("Webdriver.edge.driver", "C:/Users/Mrunal/git/Augmont/AugmontGold/Driver/msedgedriver.exe");
 			driver = new EdgeDriver();
 		}
 		
@@ -43,6 +46,7 @@ public class BaseClass {
 		log = Logger.getLogger("AugmontGold");
 		PropertyConfigurator.configure("log4j.properties");
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(40));
+//		driver.manage().timeouts().implicitlyWait(20, TimeUnit.SECONDS);
 		log.info("Browser started");
 		driver.get(URL);
 		

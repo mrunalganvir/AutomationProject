@@ -1169,3 +1169,40 @@
 2024-07-19 17:47:44,791 +0530 [main] INFO  (LoginTest.java:63) - Click on quick buy
 2024-07-19 17:47:45,269 +0530 [main] INFO  (LoginTest.java:65) - Pay now option selected
 2024-07-19 17:47:45,586 +0530 [main] INFO  (BaseClass.java:54) - Browser closed
+2025-09-24 07:46:59,946 +0530 [main] INFO  (BaseClass.java:50) - Browser started
+2025-09-24 07:47:09,215 +0530 [main] INFO  (LoginTest.java:29) - open URL
+2025-09-24 07:47:09,433 +0530 [main] INFO  (LoginTest.java:34) - close advertisement popup
+2025-09-24 07:47:09,754 +0530 [main] INFO  (LoginTest.java:36) - Click on signup button
+2025-09-24 07:47:09,935 +0530 [main] INFO  (LoginTest.java:38) - Enter Mobile number
+2025-09-24 07:47:25,104 +0530 [main] INFO  (LoginTest.java:42) - Verify captcha
+2025-09-24 07:47:30,238 +0530 [main] INFO  (LoginTest.java:45) - Click on Generate OTP
+2025-09-24 07:47:30,814 +0530 [main] INFO  (LoginTest.java:47) - Enter OTP
+2025-09-24 07:47:30,988 +0530 [main] INFO  (LoginTest.java:49) - Click submit button
+2025-09-24 07:48:22,078 +0530 [main] INFO  (BaseClass.java:58) - Browser closed
+2025-09-24 07:49:50,399 +0530 [main] INFO  (BaseClass.java:50) - Browser started
+2025-09-24 07:49:56,951 +0530 [main] INFO  (LoginTest.java:29) - open URL
+2025-09-24 07:49:57,103 +0530 [main] INFO  (LoginTest.java:34) - close advertisement popup
+2025-09-24 07:49:57,360 +0530 [main] INFO  (LoginTest.java:36) - Click on signup button
+2025-09-24 07:49:57,510 +0530 [main] INFO  (LoginTest.java:38) - Enter Mobile number
+2025-09-24 07:50:12,666 +0530 [main] INFO  (LoginTest.java:42) - Verify captcha
+2025-09-24 07:50:17,807 +0530 [main] INFO  (LoginTest.java:45) - Click on Generate OTP
+2025-09-24 07:50:18,351 +0530 [main] INFO  (LoginTest.java:47) - Enter OTP
+2025-09-24 07:50:18,511 +0530 [main] INFO  (LoginTest.java:49) - Click submit button
+2025-09-24 07:50:29,009 +0530 [main] INFO  (BaseClass.java:58) - Browser closed
+2025-09-24 07:51:10,877 +0530 [main] INFO  (BaseClass.java:50) - Browser started
+2025-09-24 07:51:24,310 +0530 [main] INFO  (LoginTest.java:29) - open URL
+2025-09-24 07:51:24,479 +0530 [main] INFO  (LoginTest.java:34) - close advertisement popup
+2025-09-24 07:51:24,756 +0530 [main] INFO  (LoginTest.java:36) - Click on signup button
+2025-09-24 07:51:24,913 +0530 [main] INFO  (LoginTest.java:38) - Enter Mobile number
+2025-09-24 07:51:40,098 +0530 [main] INFO  (LoginTest.java:42) - Verify captcha
+2025-09-24 07:51:45,256 +0530 [main] INFO  (LoginTest.java:45) - Click on Generate OTP
+2025-09-24 07:51:45,840 +0530 [main] INFO  (LoginTest.java:47) - Enter OTP
+2025-09-24 07:51:46,006 +0530 [main] INFO  (LoginTest.java:49) - Click submit button
+2025-09-24 07:52:06,414 +0530 [main] INFO  (BaseClass.java:58) - Browser closed
+2025-09-24 07:52:40,608 +0530 [main] INFO  (BaseClass.java:50) - Browser started
+2025-09-24 07:52:48,426 +0530 [main] INFO  (LoginTest.java:29) - open URL
+2025-09-24 07:52:48,622 +0530 [main] INFO  (LoginTest.java:34) - close advertisement popup
+2025-09-24 07:52:48,876 +0530 [main] INFO  (LoginTest.java:36) - Click on signup button
+2025-09-24 07:52:49,011 +0530 [main] INFO  (LoginTest.java:38) - Enter Mobile number
+2025-09-24 07:53:04,184 +0530 [main] INFO  (LoginTest.java:42) - Verify captcha
+2025-09-24 07:53:17,463 +0530 [main] INFO  (BaseClass.java:58) - Browser closed
